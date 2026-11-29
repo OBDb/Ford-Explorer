@@ -14,3 +14,6 @@ test_cases:
 - expected_values:
     EXPLORER_ODO: 211712
   response: 7E80662DD01033B00
+- expected_values:
+    EXPLORER_ODO: 212456
+  response: 7E80662DD01033DE8
