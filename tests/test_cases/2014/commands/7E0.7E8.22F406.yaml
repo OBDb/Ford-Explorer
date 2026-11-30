@@ -19,5 +19,5 @@ test_cases:
     EXPLORER_STFT: -17.96875
   response: 7E80462F40669
 - expected_values:
-    EXPLORER_STFT: 11.71875
-  response: 7E80462F4068F
+    EXPLORER_STFT: 14.84375
+  response: 7E80462F40693
