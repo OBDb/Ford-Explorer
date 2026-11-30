@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.220460
+test_cases:
+- expected_values:
+    EXPLORER_CAT_SENS_V: 0.88379
+  response: '7E8056204600389'
+- expected_values:
+    EXPLORER_CAT_SENS_V: 0.8916
+  response: '7E8056204600391'
+- expected_values:
+    EXPLORER_CAT_SENS_V: 0.89453
+  response: '7E8056204600394'
+- expected_values:
+    EXPLORER_CAT_SENS_V: 0.90332
+  response: 7E805620460039D
+- expected_values:
+    EXPLORER_CAT_SENS_V: 0.9082
+  response: 7E80562046003A2
+- expected_values:
+    EXPLORER_CAT_SENS_V: 0.91113
+  response: 7E80562046003A5
+- expected_values:
+    EXPLORER_CAT_SENS_V: 0.91895
+  response: 7E80562046003AD
+- expected_values:
+    EXPLORER_CAT_SENS_V: 0.91992
+  response: 7E80562046003AE
