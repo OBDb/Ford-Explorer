@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.22F42F
 test_cases:
 - expected_values:
+    EXPLORER_FLI: 60.39216
+  response: "22F42F1\n7E8 04 62 F4 2F 9A "
+- expected_values:
+    EXPLORER_FLI: 65.09804
+  response: "22F42F1\n7E8 04 62 F4 2F A6 "
+- expected_values:
     EXPLORER_FLI: 76.86275
   response: |-
     22F42F1

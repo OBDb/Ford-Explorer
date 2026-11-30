@@ -6,6 +6,12 @@ test_cases:
     22F406
     7E80462F40686
 - expected_values:
+    EXPLORER_STFT: -4.6875
+  response: "22F4061\n7E8 04 62 F4 06 7A "
+- expected_values:
+    EXPLORER_STFT: 1.5625
+  response: "22F4061\n7E8 04 62 F4 06 82 "
+- expected_values:
     EXPLORER_STFT: -7.03125
   response: |-
     22F4061

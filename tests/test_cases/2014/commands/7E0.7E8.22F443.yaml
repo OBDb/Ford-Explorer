@@ -1,10 +1,21 @@
 command_id: 7E0.7E8.22F443
 test_cases:
 - expected_values:
+    EXPLORER_ENG_LOAD_ACT: 20
+  response: "22F4431\n7E8 05 62 F4 43 00 33 "
+- expected_values:
+    EXPLORER_ENG_LOAD_ACT: 66.66667
+  response: "22F4431\n7E8 05 62 F4 43 00 AA "
+- expected_values:
     EXPLORER_ENG_LOAD_ACT: 21.96078
   response: |-
     22F4431
     7E80562F4430038
+- expected_values:
+    EXPLORER_ENG_LOAD_ACT: 37.64706
+  response: |-
+    22F4431
+    7E80562F4430060
 - expected_values:
     EXPLORER_ENG_LOAD_ACT: 52.15686
   response: |-

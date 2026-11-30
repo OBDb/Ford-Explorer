@@ -6,6 +6,12 @@ test_cases:
     0105
     7E803410579
 - expected_values:
+    ECT: 66
+  response: "01051\n7E8 03 41 05 6A "
+- expected_values:
+    ECT: 79
+  response: "01051\n7E8 03 41 05 77 "
+- expected_values:
     ECT: 77
   response: |-
     01051

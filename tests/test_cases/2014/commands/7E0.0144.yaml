@@ -6,6 +6,18 @@ test_cases:
     0144
     7E80441448108
 - expected_values:
+    EQ_RAT: 0.97455
+  response: "01441\n7E8 04 41 44 7C BE "
+- expected_values:
+    EQ_RAT: 0.98434
+  response: "01441\n7E8 04 41 44 7D FF "
+- expected_values:
+    EQ_RAT: 0.98529
+  response: "01441\n7E8 04 41 44 7E 1E "
+- expected_values:
+    EQ_RAT: 1
+  response: "01441\n7E8 04 41 44 80 00 "
+- expected_values:
     EQ_RAT: 0.89999
   response: |-
     01441
