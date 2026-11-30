@@ -16,8 +16,8 @@ test_cases:
     22F4061
     7E80462F40681
 - expected_values:
-    EXPLORER_STFT: -12.5
-  response: 7E80462F40670
+    EXPLORER_STFT: -17.96875
+  response: 7E80462F40669
 - expected_values:
     EXPLORER_STFT: 11.71875
   response: 7E80462F4068F
