@@ -6,6 +6,12 @@ test_cases:
     22F40D
     7E80462F40D00
 - expected_values:
+    EXPLORER_VSS: 0
+  response: "22F40D1\n7E8 04 62 F4 0D 00 "
+- expected_values:
+    EXPLORER_VSS: 90
+  response: "22F40D1\n7E8 04 62 F4 0D 5A "
+- expected_values:
     EXPLORER_VSS: 57
   response: |-
     22F40D1
@@ -15,6 +21,9 @@ test_cases:
   response: |-
     22F40D1
     7E80462F40D44
+- expected_values:
+    EXPLORER_VSS: 24
+  response: '7E8 04 62 F4 0D 18 '
 - expected_values:
     EXPLORER_VSS: 0
   response: 7E80462F40D00

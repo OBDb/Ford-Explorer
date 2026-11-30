@@ -1,6 +1,12 @@
 command_id: 7E0.0131
 test_cases:
 - expected_values:
+    CLR_DIST: 2469
+  response: "0131\n7E8 04 41 31 09 A5 "
+- expected_values:
+    CLR_DIST: 2470
+  response: "0131\n7E8 04 41 31 09 A6 "
+- expected_values:
     CLR_DIST: 1360
   response: |-
     01311
