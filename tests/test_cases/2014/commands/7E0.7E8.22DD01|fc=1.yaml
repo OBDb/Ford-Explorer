@@ -4,8 +4,8 @@ test_cases:
     EXPLORER_ODO: 212833
   response: "22DD01\n7E8 06 62 DD 01 03 3F 61 "
 - expected_values:
-    EXPLORER_ODO: 212834
-  response: "22DD01\n7E8 06 62 DD 01 03 3F 62 "
+    EXPLORER_ODO: 212964
+  response: "22DD01\n7E8 06 62 DD 01 03 3F E4 "
 - expected_values:
     EXPLORER_ODO: 211725
   response: |-
