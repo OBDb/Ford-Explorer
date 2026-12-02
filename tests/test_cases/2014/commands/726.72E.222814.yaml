@@ -23,5 +23,5 @@ test_cases:
     EXPLORER_TP_FR: 36.75
   response: 72E0562281402DF
 - expected_values:
-    EXPLORER_TP_FR: 40.1
-  response: '72E056228140322'
+    EXPLORER_TP_FR: 39.35
+  response: '72E056228140313'
