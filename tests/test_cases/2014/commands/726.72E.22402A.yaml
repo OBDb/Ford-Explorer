@@ -4,8 +4,8 @@ test_cases:
     EXPLORER_VEH_BAT_V: 12.8
   response: "22402A\n72E 04 62 40 2A 88 "
 - expected_values:
-    EXPLORER_VEH_BAT_V: 13.8
-  response: "22402A\n72E 04 62 40 2A 9C "
+    EXPLORER_VEH_BAT_V: 13.85
+  response: "22402A\n72E 04 62 40 2A 9D "
 - expected_values:
     EXPLORER_VEH_BAT_V: 13.55
   response: |-
