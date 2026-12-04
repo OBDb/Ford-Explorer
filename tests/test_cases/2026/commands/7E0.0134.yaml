@@ -13,9 +13,9 @@ test_cases:
     O2S11_CURRENT: -0.0625
   response: 7E80641347FFF7FF0
 - expected_values:
-    LAMBDA11_CURRENT: 1.01666
+    LAMBDA11_CURRENT: 1.01379
     O2S11_CURRENT: 0
-  response: '7E806413482228000'
+  response: 7E806413481C48000
 - expected_values:
     LAMBDA11_CURRENT: 1.98676
     O2S11_CURRENT: 1.07422
