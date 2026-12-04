@@ -4,6 +4,9 @@ test_cases:
     EQ_RAT: 0.99057
   response: "0144\n7E8 04 41 44 7E CB "
 - expected_values:
+    EQ_RAT: 0.99203
+  response: "0144\n7E8 04 41 44 7E FB "
+- expected_values:
     EQ_RAT: 1.00806
   response: |-
     0144
