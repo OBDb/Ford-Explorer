@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.224195
 test_cases:
 - expected_values:
-    EXPLORER_DTE_DISP: 75.3
-  response: 7E80562419502F1
+    EXPLORER_DTE_DISP: 31.1
+  response: '7E8056241950137'
 - expected_values:
     EXPLORER_DTE_DISP: 76.7
   response: 7E80562419502FF
