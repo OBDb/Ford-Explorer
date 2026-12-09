@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    EXPLORER_APP1_V: 0.77148
+  response: '7E8056209140316'
+- expected_values:
+    EXPLORER_APP1_V: 1.00098
+  response: '7E8056209140401'
+- expected_values:
+    EXPLORER_APP1_V: 1.47949
+  response: 7E80562091405EB
+- expected_values:
+    EXPLORER_APP1_V: 1.51855
+  response: '7E8056209140613'
