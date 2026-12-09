@@ -1,4 +1,4 @@
-command_id: 7E0.7E8.221E63
+command_id: 7E0.7E8.221E63|f=2027-;-2019
 test_cases:
 - expected_values:
     EXPLORER_AWD_CLU_CMD_CTRL_SIG: 61.96078
