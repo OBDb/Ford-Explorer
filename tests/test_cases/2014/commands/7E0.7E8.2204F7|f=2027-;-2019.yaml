@@ -1,4 +1,4 @@
-command_id: 7E0.7E8.2204F7
+command_id: 7E0.7E8.2204F7|f=2027-;-2019
 test_cases:
 - expected_values:
     EXPLORER_GEN_CURRENT: 51.95212
