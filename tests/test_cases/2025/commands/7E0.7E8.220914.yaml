@@ -4,8 +4,11 @@ test_cases:
     EXPLORER_APP1_V: 0.77148
   response: '7E8056209140316'
 - expected_values:
+    EXPLORER_APP1_V: 1.00098
+  response: '7E8056209140401'
+- expected_values:
     EXPLORER_APP1_V: 1.49902
   response: 7E80562091405FF
 - expected_values:
-    EXPLORER_APP1_V: 1.77246
-  response: '7E8056209140717'
+    EXPLORER_APP1_V: 4.02832
+  response: 7E805620914101D

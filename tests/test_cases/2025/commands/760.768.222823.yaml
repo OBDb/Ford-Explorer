@@ -4,8 +4,8 @@ test_cases:
     EXPLORER_BRK_PDL_PCT: 0
   response: '768056228230000'
 - expected_values:
+    EXPLORER_BRK_PDL_PCT: 5.11
+  response: 7680562282301FF
+- expected_values:
     EXPLORER_BRK_PDL_PCT: -0.02
   response: 76805622823FFFE
-- expected_values:
-    EXPLORER_BRK_PDL_PCT: -0.01
-  response: 76805622823FFFF
