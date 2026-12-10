@@ -10,5 +10,5 @@ test_cases:
     EXPLORER_TOT: 63.875
   response: 7E805621E1C03FE
 - expected_values:
-    EXPLORER_TOT: 80.1875
-  response: 7E805621E1C0503
+    EXPLORER_TOT: 80
+  response: 7E805621E1C0500
