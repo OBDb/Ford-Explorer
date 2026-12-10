@@ -10,6 +10,12 @@ test_cases:
     EXPLORER_BRK_HYD_KPA: 66.6
   response: '768056220340002'
 - expected_values:
+    EXPLORER_BRK_HYD_KPA: 99.9
+  response: '768056220340003'
+- expected_values:
+    EXPLORER_BRK_HYD_KPA: 133.2
+  response: '768056220340004'
+- expected_values:
     EXPLORER_BRK_HYD_KPA: 266.4
   response: '768056220340008'
 - expected_values:
