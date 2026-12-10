@@ -1,0 +1,17 @@
+command_id: 760.768.222034
+test_cases:
+- expected_values:
+    EXPLORER_BRK_HYD_KPA: 0
+  response: '768056220340000'
+- expected_values:
+    EXPLORER_BRK_HYD_KPA: 33.3
+  response: '768056220340001'
+- expected_values:
+    EXPLORER_BRK_HYD_KPA: 66.6
+  response: '768056220340002'
+- expected_values:
+    EXPLORER_BRK_HYD_KPA: 266.4
+  response: '768056220340008'
+- expected_values:
+    EXPLORER_BRK_HYD_KPA: 432.9
+  response: 76805622034000D
