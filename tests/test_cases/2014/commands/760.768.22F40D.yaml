@@ -1,0 +1,11 @@
+command_id: 760.768.22F40D
+test_cases:
+- expected_values:
+    EXPLORER_VSS_760: 13
+  response: 7680462F40D0D
+- expected_values:
+    EXPLORER_VSS_760: 22
+  response: 7680462F40D16
+- expected_values:
+    EXPLORER_VSS_760: 66
+  response: 7680462F40D42

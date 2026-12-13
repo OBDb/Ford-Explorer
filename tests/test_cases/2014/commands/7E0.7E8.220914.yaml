@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    EXPLORER_APP1_V: 0.98828
+  response: 7E80562091403F4
