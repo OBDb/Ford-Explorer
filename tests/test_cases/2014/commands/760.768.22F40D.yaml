@@ -1,11 +1,32 @@
 command_id: 760.768.22F40D
 test_cases:
 - expected_values:
+    EXPLORER_VSS_760: 0
+  response: 7680462F40D00
+- expected_values:
+    EXPLORER_VSS_760: 2
+  response: 7680462F40D02
+- expected_values:
+    EXPLORER_VSS_760: 12
+  response: 7680462F40D0C
+- expected_values:
     EXPLORER_VSS_760: 13
   response: 7680462F40D0D
 - expected_values:
     EXPLORER_VSS_760: 22
   response: 7680462F40D16
 - expected_values:
+    EXPLORER_VSS_760: 53
+  response: 7680462F40D35
+- expected_values:
+    EXPLORER_VSS_760: 63
+  response: 7680462F40D3F
+- expected_values:
     EXPLORER_VSS_760: 66
   response: 7680462F40D42
+- expected_values:
+    EXPLORER_VSS_760: 68
+  response: 7680462F40D44
+- expected_values:
+    EXPLORER_VSS_760: 73
+  response: 7680462F40D49
