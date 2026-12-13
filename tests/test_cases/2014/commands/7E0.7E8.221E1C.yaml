@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221E1C
 test_cases:
 - expected_values:
-    EXPLORER_TOT: 78.75
-  response: 7E805621E1C04EC
+    EXPLORER_TOT: 59.6875
+  response: 7E805621E1C03BB
 - expected_values:
     EXPLORER_TOT: 95.875
   response: 7E805621E1C05FE
