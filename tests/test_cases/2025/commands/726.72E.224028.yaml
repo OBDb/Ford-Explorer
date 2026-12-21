@@ -6,3 +6,18 @@ test_cases:
 - expected_values:
     EXPLORER_BATT_SOC: 76
   response: 72E046240284C
+- expected_values:
+    EXPLORER_BATT_SOC: 89
+  response: '72E0462402859'
+- expected_values:
+    EXPLORER_BATT_SOC: 90
+  response: 72E046240285A
+- expected_values:
+    EXPLORER_BATT_SOC: 91
+  response: 72E046240285B
+- expected_values:
+    EXPLORER_BATT_SOC: 92
+  response: 72E046240285C
+- expected_values:
+    EXPLORER_BATT_SOC: 93
+  response: 72E046240285D
