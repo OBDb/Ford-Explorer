@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     EXPLORER_PCM_VEH_ODO: 117764.3
   response: 7E80762F4A60011F82B
+- expected_values:
+    EXPLORER_PCM_VEH_ODO: 120281.9
+  response: 7E80762F4A600125A83
