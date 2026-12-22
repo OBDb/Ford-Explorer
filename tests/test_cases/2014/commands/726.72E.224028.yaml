@@ -10,6 +10,9 @@ test_cases:
     EXPLORER_BATT_SOC: 63
   response: 72E046240283F
 - expected_values:
+    EXPLORER_BATT_SOC: 65
+  response: '72E0462402841'
+- expected_values:
     EXPLORER_BATT_SOC: 94
   response: 72E046240285E
 - expected_values:
