@@ -4,8 +4,8 @@ test_cases:
     EXPLORER_ECT: 75.64062
   response: 7E80562038F12E9
 - expected_values:
-    EXPLORER_ECT: 79.82812
-  response: 7E80562038F13F5
+    EXPLORER_ECT: 87.875
+  response: 7E80562038F15F8
 - expected_values:
-    EXPLORER_ECT: 92.09375
-  response: 7E80562038F1706
+    EXPLORER_ECT: 92.07812
+  response: 7E80562038F1705
