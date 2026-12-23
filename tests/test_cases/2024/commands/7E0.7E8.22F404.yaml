@@ -4,5 +4,5 @@ test_cases:
     EXPLORER_ENG_LOAD_PCT: 0
   response: 7E80462F40400
 - expected_values:
-    EXPLORER_ENG_LOAD_PCT: 80.39216
-  response: 7E80462F404CD
+    EXPLORER_ENG_LOAD_PCT: 89.41176
+  response: 7E80462F404E4
