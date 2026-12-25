@@ -10,6 +10,11 @@ test_cases:
     CLR_DIST: 2600
   response: "0131\n7E8 04 41 31 0A 28 "
 - expected_values:
+    CLR_DIST: 4058
+  response: |-
+    0131
+    7E80441310FDA
+- expected_values:
     CLR_DIST: 1360
   response: |-
     01311
