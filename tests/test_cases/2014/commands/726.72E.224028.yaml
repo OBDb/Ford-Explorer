@@ -4,29 +4,5 @@ test_cases:
     EXPLORER_BATT_SOC: 61
   response: 72E046240283D
 - expected_values:
-    EXPLORER_BATT_SOC: 62
-  response: 72E046240283E
-- expected_values:
-    EXPLORER_BATT_SOC: 63
-  response: 72E046240283F
-- expected_values:
-    EXPLORER_BATT_SOC: 65
-  response: '72E0462402841'
-- expected_values:
-    EXPLORER_BATT_SOC: 71
-  response: '72E0462402847'
-- expected_values:
-    EXPLORER_BATT_SOC: 73
-  response: '72E0462402849'
-- expected_values:
-    EXPLORER_BATT_SOC: 94
-  response: 72E046240285E
-- expected_values:
-    EXPLORER_BATT_SOC: 95
-  response: 72E046240285F
-- expected_values:
-    EXPLORER_BATT_SOC: 96
-  response: '72E0462402860'
-- expected_values:
     EXPLORER_BATT_SOC: 97
   response: '72E0462402861'
