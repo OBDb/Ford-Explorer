@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F431
 test_cases:
 - expected_values:
-    EXPLORER_DIST_DTC_CLR: 6762
-  response: 7E80562F4311A6A
+    EXPLORER_DIST_DTC_CLR: 0
+  response: 7E80562F4310000
 - expected_values:
     EXPLORER_DIST_DTC_CLR: 6882
   response: 7E80562F4311AE2

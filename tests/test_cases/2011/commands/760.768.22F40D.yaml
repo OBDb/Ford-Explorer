@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     EXPLORER_VSS_760: 0
   response: 7680462F40D00
+- expected_values:
+    EXPLORER_VSS_760: 19
+  response: 7680462F40D13
