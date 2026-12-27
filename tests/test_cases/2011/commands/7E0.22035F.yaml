@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     EXPLORER_RO2_V: 0.00391
   response: 7E80562035F0004
+- expected_values:
+    EXPLORER_RO2_V: 0.82031
+  response: 7E80562035F0348

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     EXPLORER_DIST_DTC_CLR: 6882
   response: 7E80562F4311AE2
+- expected_values:
+    EXPLORER_DIST_DTC_CLR: 8829
+  response: 7E80562F431227D

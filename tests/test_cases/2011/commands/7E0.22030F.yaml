@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     EXPLORER_CL: 1
   response: 7E80562030F8000
+- expected_values:
+    EXPLORER_CL: 1.01007
+  response: 7E80562030F814A
