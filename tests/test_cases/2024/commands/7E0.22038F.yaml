@@ -1,8 +1,8 @@
 command_id: 7E0.22038F
 test_cases:
 - expected_values:
-    EXPLORER_ECT: 39.10938
-  response: 7E80562038F09C7
+    EXPLORER_ECT: 38.65625
+  response: 7E80562038F09AA
 - expected_values:
     EXPLORER_ECT: 91.98438
   response: 7E80562038F16FF
