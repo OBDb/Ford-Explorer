@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     EXPLORER_OAR: 0.28851
   response: 7E8056203E81277
+- expected_values:
+    EXPLORER_OAR: 1
+  response: 7E8056203E84000
