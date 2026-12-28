@@ -4,6 +4,11 @@ test_cases:
     EXPLORER_ENG_LOAD_ACT: 21.96078
   response: "22F443\n7E8 05 62 F4 43 00 38 "
 - expected_values:
+    EXPLORER_ENG_LOAD_ACT: 18.03922
+  response: |-
+    22F443
+    7E80562F443002E
+- expected_values:
     EXPLORER_ENG_LOAD_ACT: 20
   response: "22F4431\n7E8 05 62 F4 43 00 33 "
 - expected_values:
@@ -24,6 +29,9 @@ test_cases:
   response: |-
     22F4431
     7E80562F4430085
+- expected_values:
+    EXPLORER_ENG_LOAD_ACT: 18.03922
+  response: '7E8 05 62 F4 43 00 2E '
 - expected_values:
     EXPLORER_ENG_LOAD_ACT: 0
   response: 7E80562F4430000
