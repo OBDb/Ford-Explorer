@@ -22,6 +22,9 @@ test_cases:
     22402A1
     72E0462402A92
 - expected_values:
+    EXPLORER_VEH_BAT_V: 14.2
+  response: '72E 04 62 40 2A A4 '
+- expected_values:
     EXPLORER_VEH_BAT_V: 10.35
   response: 72E0462402A57
 - expected_values:

@@ -15,6 +15,9 @@ test_cases:
     2228131
     72E0562281302BC
 - expected_values:
+    EXPLORER_TP_FL: 42.6
+  response: '72E 05 62 28 13 03 54 '
+- expected_values:
     EXPLORER_TP_FL: 31.5
   response: '72E056228130276'
 - expected_values:
